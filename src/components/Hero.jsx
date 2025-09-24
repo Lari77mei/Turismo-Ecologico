@@ -45,7 +45,7 @@ const HeroContent = styled.div`
 
 const HeroTitle = styled.h1`
   font-family: 'BDScript';
-  font-size: 6rem;
+  font-size: 5rem;
   text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
   margin-bottom: 1rem;
 
@@ -67,7 +67,7 @@ const H2 = styled.p`
 
 const HeroSubtitle = styled.p`
   font-family: 'HattonMedium', sans-serif;
-  font-size: 1.5rem;
+  font-size: 1.3rem;
   max-width: 600px;
   margin-bottom: 2rem;
   text-shadow: 2px 2px 6px rgba(0,0,0,0.6);
@@ -142,18 +142,18 @@ const HeroButton = styled.button`
 const Hero = () => (
   <HeroSection>
     <HeroContent>
-      <HeroTitle>Plante o Futuro</HeroTitle>
-      <HeroSubtitle>Transformando áreas urbanas em espaços verdes e saudáveis.</HeroSubtitle>
-      <ButtonPrimary>Doe Aqui! </ButtonPrimary>
+      <HeroTitle>Viva Experiências Naturais</HeroTitle>
+      <HeroSubtitle>Faça passeios em áreas urbanas em espaços verdes e saudáveis.</HeroSubtitle>
+      <ButtonPrimary>Saiba mais! </ButtonPrimary>
     </HeroContent>
 
       <HeroFormBox>
-      <H2>Seja Voluntário</H2>
+      <H2>Seja um Turista Ecológico!</H2>
        <form>
         <HeroInput type="text" placeholder="Nome" required />
         <HeroInput type="email" placeholder="E-mail" required />
         <HeroInput type="tel" placeholder="Telefone" required />
-        <HeroButton type="submit">Quero Ajudar</HeroButton>
+        <HeroButton type="submit">Cadastrar</HeroButton>
        </form>
       </HeroFormBox>
   </HeroSection>

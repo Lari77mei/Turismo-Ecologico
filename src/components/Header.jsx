@@ -1,4 +1,3 @@
-// src/components/Header.jsx
 import React from "react";
 import styled from "styled-components";
 
@@ -76,13 +75,13 @@ export default function Header() {
   return (
     <HeaderContainer>
       <LogoContainer>
-        <LogoImage src="/save.svg" alt="Logo ONG Ambiental" />
-        <Logo>ONG Ambiental</Logo>
+        <LogoImage src="/save.svg" alt="Logo Turismo Sustentável" />
+        <Logo>Turismo Sustentável</Logo>
       </LogoContainer>
       <Nav>
         <a href="#hero">Início</a>
         <a href="#about">Sobre</a>
-        <a href="#form">Voluntários</a>
+        <a href="#form">Passeios</a>
         <a href="#contact">Contato</a>
       </Nav>
     </HeaderContainer>

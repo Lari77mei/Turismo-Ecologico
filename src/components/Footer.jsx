@@ -17,7 +17,7 @@ const FooterContainer = styled.footer`
 export default function Footer() {
   return (
     <FooterContainer>
-      ONG Ambiente © 2025 | contato: @ongambiente.org
+      Turismo Sustentável © 2025 | contato: @turismosustentavel.org
     </FooterContainer>
   );
 }
