@@ -1,31 +1,23 @@
 import React from "react";
-import styled from "styled-components";
-import { GlobalStyle } from './styles/StyledComponents';
-import Hero from "./components/Hero.jsx";
-import Header from "./components/Header.jsx";
-import Footer from "./components/Footer.jsx";
-import Form from "./components/Form.jsx";
+import { GlobalStyle } from "./styles/StyledComponents";
+import Header from "./components/Header";
+import Hero from "./components/Hero";
+import Sustentavel from "./components/Sustentavel";
+import Form from "./components/Form";
+import Footer from "./components/Footer";
 
 
-const Container = styled.div`
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-`;
-
-function App() {
-
-
+export default function App() {
   return (
     <>
       <GlobalStyle />
       <Header />
-      <Hero />
-      <Form/>
-      <Container></Container>
+      <main role="main" aria-label="Conteúdo principal">
+        <Hero />
+        <Sustentavel />
+        <Form />
+      </main>
       <Footer />
     </>
   );
 }
-
-export default App;

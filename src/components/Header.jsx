@@ -78,13 +78,12 @@ export default function Header() {
         <LogoImage src="/save.svg" alt="Logo Turismo Sustentável" />
         <Logo>Turismo Sustentável</Logo>
       </LogoContainer>
-      <Nav>
+      <Nav role="navigation" aria-label="Menu principal">
         <a href="#hero">Início</a>
-        <a href="#about">Sobre</a>
         <a href="#form">Passeios</a>
+        <a href="#sustentavel">Como ser Sustentável</a>
         <a href="#contact">Contato</a>
       </Nav>
     </HeaderContainer>
   );
 }
-

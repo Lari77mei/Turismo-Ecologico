@@ -1,96 +1,61 @@
-import React, { useState } from "react";
+import React from "react";
 import styled from "styled-components";
 import passeiosData from "../data/passeiosData";
 
-// Título da seção
+
 const SectionTitle = styled.h2`
-  font-size: 2.5rem;
-  text-align: center;
-  margin: 120px 0 2rem 0; /* espaço do header fixo */
-  color: #144631ff;
-
-  @media (max-width: 768px) {
-    font-size: 2rem;
-    margin-top: 100px;
-  }
-
-  @media (max-width: 480px) {
-    font-size: 1.8rem;
-    margin-top: 90px;
-  }
+  font-size:1.5rem;
+  text-align:center;
+  margin: 2.5rem 0 1rem 0;
+  color: var(--text);
 `;
 
-// Container geral da lista
-const Container = styled.div`
-  max-width: 1000px;
-  margin: 0 auto 2rem auto;
-  display: flex;
-  flex-wrap: wrap;
-  gap: 1.5rem;
-  justify-content: center;
+const Container = styled.section`
+  max-width:1000px;
+  margin: 0 auto 3rem auto;
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+  justify-content:center;
+  padding: 0 1rem;
 `;
 
-// Card de cada passeio
-const Card = styled.div`
-  background: #f0f8f8;
-  border-radius: 12px;
-  overflow: hidden;
-  width: 300px;
-  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
-  display: flex;
-  flex-direction: column;
+const Card = styled.article`
+  background: var(--card-bg);
+  width:300px;
+  border-radius:12px;
+  overflow:hidden;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.06);
+  display:flex;
+  flex-direction:column;
 `;
 
-// Imagem do passeio
-const CardImage = styled.img`
-  width: 100%;
-  height: 180px;
-  object-fit: cover;
+const CardImage = styled.img` width:100%; height:180px; object-fit:cover; `;
+const CardContent = styled.div` padding:1rem; flex:1; `;
+const Title = styled.h3` font-size:1.1rem; margin-bottom:0.5rem; `;
+const Description = styled.p` color:var(--muted); margin-bottom:1rem; `;
+const Button = styled.button.attrs({ type: "button" })`
+  background: var(--brand-green);
+  color:white;
+  border:none;
+  padding:0.6rem 0.9rem;
+  border-radius:8px;
+  cursor:pointer;
+  &:hover{ background: var(--brand-green-dark); }
 `;
 
-// Conteúdo do card
-const CardContent = styled.div`
-  padding: 1rem;
-  flex: 1;
-`;
-
-const Title = styled.h3`
-  font-size: 1.5rem;
-  margin-bottom: 0.5rem;
-`;
-
-const Description = styled.p`
-  font-size: 1rem;
-  color: #333;
-  margin-bottom: 1rem;
-`;
-
-const Button = styled.button`
-  padding: 0.7rem 1rem;
-  background: #2b9286;
-  color: white;
-  border: none;
-  border-radius: 8px;
-  cursor: pointer;
-  font-size: 1rem;
-  transition: 0.3s;
-  &:hover { background: #25887c; }
-`;
-
-export default function Form() {
-  const [passeios] = useState(passeiosData); // estado apenas para demonstração
-
+export default function Form(){
   return (
     <>
-      <SectionTitle>Passeios</SectionTitle>
-      <Container>
-        {passeios.map((p) => (
-          <Card key={p.id}>
-            <CardImage src={p.imagem} alt={p.titulo} />
+      <SectionTitle id="form">Passeios</SectionTitle>
+      <Container aria-label="Lista de passeios">
+        {passeiosData.map((p) => (
+          <Card key={p.id} role="article" aria-label={`Passeio ${p.titulo}`}>
+            <CardImage src={p.imagem} alt={`Imagem do passeio ${p.titulo}`} />
             <CardContent>
               <Title>{p.titulo}</Title>
               <Description>{p.descricao}</Description>
-              <Button>Saiba mais</Button>
+              <Button aria-label={`Saiba mais sobre ${p.titulo}`}>Saiba mais</Button>
             </CardContent>
           </Card>
         ))}

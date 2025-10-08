@@ -2,7 +2,11 @@ import React from "react";
 import styled from "styled-components";
 import heroBg from "../assets/images/city.jpg";
 
-const HeroSection = styled.section`
+const HeroSection = styled.section.attrs({
+  id: "hero",
+  role: "region",
+  "aria-label": "Início"
+})`
   display: flex;
   justify-content: space-between;
   align-items: center;
@@ -11,17 +15,16 @@ const HeroSection = styled.section`
   height: calc(100vh - 100px); // altura total da tela menos header
   background: url(${heroBg}) no-repeat center/cover;
 
- @media (max-width: 1024px) {
-    flex-direction: row;             // mantém horizontal
+  @media (max-width: 1024px) {
+    flex-direction: row;
   }
 
   @media (max-width: 768px) {
-    flex-direction: column;        // empilha quando for muito pequeno
+    flex-direction: column;
     justify-content: center;
     align-items: center;
     padding: 1rem;
-    height: auto;                // permite empilhar verticalmente no mobile
-
+    height: auto;
   }
 `;
 
