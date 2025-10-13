@@ -80,8 +80,9 @@ export default function Header() {
       </LogoContainer>
       <Nav role="navigation" aria-label="Menu principal">
         <a href="#hero">Início</a>
+        <a href="#sustentavel">Como ser Sustentável</a>       
         <a href="#form">Passeios</a>
-        <a href="#sustentavel">Como ser Sustentável</a>
+        <a href="#mapa">Caronas</a>
         <a href="#contact">Contato</a>
       </Nav>
     </HeaderContainer>

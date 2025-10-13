@@ -5,7 +5,7 @@ import Hero from "./components/Hero";
 import Sustentavel from "./components/Sustentavel";
 import Form from "./components/Form";
 import Footer from "./components/Footer";
-
+import Caronas from "./components/Caronas"; 
 
 export default function App() {
   return (
@@ -15,7 +15,8 @@ export default function App() {
       <main role="main" aria-label="Conteúdo principal">
         <Hero />
         <Sustentavel />
-        <Form />
+        <Form />        
+        <Caronas /> 
       </main>
       <Footer />
     </>
